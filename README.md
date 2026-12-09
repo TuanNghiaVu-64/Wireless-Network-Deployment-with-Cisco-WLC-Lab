@@ -4,9 +4,9 @@ Cisco Packet Tracer lab demonstrating the end-to-end deployment and management o
 
 ## Scope & Implementation
 - **Wireless LAN Controller (WLC):** Centralized management and provisioning of Lightweight Access Points (LAPs) via CAPWAP.
-- **WLAN Segmentation:** Separated **Corporate** and **Guest** SSIDs mapped to dedicated VLANs for traffic isolation.
-- **Security & Authentication:** Configured **WPA2-Enterprise** with **RADIUS** server integration for Corporate user authentication, alongside isolated access policies for Guest clients.
-- **Core Network Services:** Integrated **DHCP** pools and **DNS** resolution across management and wireless client subnets.
+- **WLAN Segmentation:** Separated Corporate and Guest SSIDs mapped to dedicated VLANs for traffic isolation.
+- **Security & Authentication:** Configured WPA2-Enterprise with RADIUS server integration for Corporate user authentication, alongside isolated access policies for Guest clients.
+- **Core Network Services:** Integrated DHCP pools and DNS resolution across management and wireless client subnets.
 
 ## Repository Contents
 - `*.pkt` — Initial and fully configured Cisco Packet Tracer topology files.
