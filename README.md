@@ -21,11 +21,6 @@ Cisco Packet Tracer lab demonstrating the end-to-end deployment and management o
   <img src="docs/wlc-wlans.png" alt="WLC WLAN Configuration" width="700" />
 </p>
 
-### RADIUS Authentication & Client Association
-<p align="center">
-  <img src="docs/wlc-verification.png" alt="Wireless Client Verification" width="700" />
-</p>
-
 ## Repository Contents
 - `*.pkt` — Initial and fully configured Cisco Packet Tracer topology files.
 - `configs.zip` — Running configurations for switches, routers, and WLC parameters.
